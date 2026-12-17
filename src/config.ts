@@ -36,9 +36,10 @@ export const CITYST = `${BIZ.CITY}, ${BIZ.ST}`;
 
 /* Photos live in /public/images. Replace the files (keep the names) or change the paths. */
 export const PHOTOS = {
-  a: { src: '/images/photo-office.jpg', alt: 'Team working in a bright open office (sample photo)' },
-  b: { src: '/images/photo-house.jpg', alt: 'Worker on a ladder outside a modern two-story home (sample photo)' },
-  c: { src: '/images/photo-interior.jpg', alt: 'Worker in a bright living room with furniture covered (sample photo)' },
+  a: { src: '/images/photo-office.jpg', alt: 'Cleaner using a carpet extractor in a bright, sunny room' },
+  b: { src: '/images/photo-house.jpg', alt: 'Cleaners wiping cabinets and sweeping a white kitchen' },
+  c: { src: '/images/photo-interior.jpg', alt: 'Cleaning team vacuuming and mopping a bright living room' },
+  d: { src: '/images/photo-detail.jpg', alt: 'Smiling cleaner in blue overalls wiping a wooden desk while a coworker mops' },
 } as const;
 export type PhotoKey = keyof typeof PHOTOS;
 
@@ -55,7 +56,7 @@ export interface Service {
 
 export const SERVICES: Service[] = [
   { id: 'house-cleaning', n: 'Residential House Cleaning', s: 'Kitchens, bathrooms, floors, dusting and everyday upkeep.', cta: 'Get an estimate', v: 'House cleaning', d: 'Regular upkeep for busy households. We clean kitchens, bathrooms, bedrooms, living areas and floors, and we follow a checklist so nothing gets skipped.', l: ['Kitchen counters, sinks and appliance exteriors', 'Bathrooms, tubs, showers and toilets', 'Dusting, vacuuming and mopping', 'Trash removal and light tidying'], photo: 'c' },
-  { id: 'deep-cleaning', n: 'Deep Cleaning', s: 'Baseboards, appliances, grout and built-up grime for a true reset.', cta: 'Book a deep clean', v: 'Deep cleaning', d: 'A slower, more thorough clean for homes that need a reset, or for a fresh start before starting recurring service.', l: ['Baseboards, doors and window sills', 'Inside oven, microwave and refrigerator', 'Grout and tile scrubbing', 'Detailed bathroom and kitchen cleaning'], photo: 'c' },
+  { id: 'deep-cleaning', n: 'Deep Cleaning', s: 'Baseboards, appliances, grout and built-up grime for a true reset.', cta: 'Book a deep clean', v: 'Deep cleaning', d: 'A slower, more thorough clean for homes that need a reset, or for a fresh start before starting recurring service.', l: ['Baseboards, doors and window sills', 'Inside oven, microwave and refrigerator', 'Grout and tile scrubbing', 'Detailed bathroom and kitchen cleaning'], photo: 'd' },
   { id: 'move-in-move-out', n: 'Move-In and Move-Out Cleaning', s: 'Get your deposit back or welcome the next owner to a spotless home.', cta: 'Plan your move clean', v: 'Move-in/move-out', d: 'An empty-home clean designed for landlords, tenants, sellers and new owners.', l: ['Inside cabinets and drawers', 'Appliances inside and out', 'Floors, baseboards and closets', 'Fixtures, vents and light switches'], photo: 'b' },
   { id: 'office-commercial', n: 'Office and Commercial Cleaning', s: 'Reliable cleaning on a schedule that fits your business hours.', cta: 'Request a commercial bid', v: 'Office cleaning', d: 'Offices, studios and small retail spaces cleaned before or after hours so your team never works around us.', l: ['Desks, common areas and break rooms', 'Restrooms restocked and sanitized', 'Floors vacuumed and mopped', 'Trash and recycling removal'], photo: 'a' },
   { id: 'post-construction', n: 'Post-Construction Cleanup', s: 'Dust, debris and residue removed after remodels and new builds.', cta: 'Clean up after the build', v: 'Post-construction', d: 'The final clean after contractors leave, so the space is ready to use or show.', l: ['Fine dust removal from every surface', 'Window and glass cleaning', 'Adhesive and paint-splatter cleanup', 'Floors, vents and fixtures'], photo: 'b' },
@@ -100,4 +101,4 @@ export const FAQS: [string, string][] = [
 export const REVIEWS: [string, string][] = [];
 
 /* Gallery: which photos to show */
-export const GALLERY: PhotoKey[] = ['a', 'b', 'c'];
+export const GALLERY: PhotoKey[] = ['c', 'b', 'a', 'd'];
